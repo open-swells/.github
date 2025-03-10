@@ -7,5 +7,4 @@
 ### Repositories 
 1. [open-swells-app](https://github.com/open-swells/open-swells-app): hosts the web app
 2. [open-swells-db](https://github.com/open-swells/open-swells-db): database schematics and creation 
-3. [grib-parse-collect](https://github.com/open-swells/open-swells-db): parses grib files and creates contour lines for map forecasts
-4. [research](https://github.com/open-swells/open-swells-db): outdated models
+3. [grib-parse-collect](https://github.com/open-swells/grib-parse-collect): parses grib files and creates contour lines for map forecasts
